@@ -1,0 +1,23 @@
+Train: Train.txt
+names:
+  0: auto
+  1: board
+  2: bike
+  3: building
+  4: car
+  5: cow
+  6: dog
+  7: footpath
+  8: fence
+  9: rider
+  10: person
+  11: pot
+  12: pillar
+  13: tree
+  14: traffic signal
+  15: electric pole
+  16: flag
+  17: bus
+  18: bicycle
+  19: truck
+path: .
